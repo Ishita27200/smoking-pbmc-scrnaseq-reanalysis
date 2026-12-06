@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project-specific
+data/
+*.h5ad
+*.rds
+.DS_Store
