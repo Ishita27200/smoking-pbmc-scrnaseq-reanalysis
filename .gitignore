@@ -226,4 +226,6 @@ __marimo__/
 data/
 *.h5ad
 *.rds
-.DS_Store
+.DS_Store.Rhistory
+.RData
+.Rproj.user/
