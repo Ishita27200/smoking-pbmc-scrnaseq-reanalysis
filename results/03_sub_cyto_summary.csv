@@ -1,0 +1,3 @@
+sub_cyto,n_cells,median_genes,frac_deep,max_donor_frac,n_donors_ge5
+"4,0",1371,1349.0,0.43,0.22,8
+"4,1",1138,1775.0,0.48,0.21,8

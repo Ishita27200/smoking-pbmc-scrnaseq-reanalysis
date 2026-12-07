@@ -1,0 +1,13 @@
+,deep,deep,shallow,shallow
+,ct_top1,frac1,ct_top1,frac1
+leiden_0.8,,,,
+0,Tcm/Naive helper T cells,0.63,Tcm/Naive helper T cells,0.52
+1,Naive B cells,0.51,Tcm/Naive helper T cells,0.32
+2,Tcm/Naive helper T cells,0.64,Tcm/Naive helper T cells,0.78
+3,Tcm/Naive helper T cells,0.65,Tcm/Naive helper T cells,0.77
+4,Tem/Temra cytotoxic T cells,0.57,Tcm/Naive helper T cells,0.44
+5,Classical monocytes,0.57,Tcm/Naive helper T cells,0.41
+6,Tcm/Naive helper T cells,0.44,Tcm/Naive helper T cells,0.74
+7,Mast cells,0.44,Tcm/Naive helper T cells,0.63
+8,Tcm/Naive helper T cells,0.48,Tcm/Naive helper T cells,0.62
+9,Tcm/Naive helper T cells,0.4,Tcm/Naive helper T cells,0.68

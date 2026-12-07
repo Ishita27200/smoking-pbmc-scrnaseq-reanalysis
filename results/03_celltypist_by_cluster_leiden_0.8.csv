@@ -1,0 +1,11 @@
+leiden_0.8,ct_top1,frac1,ct_top2,frac2,median_conf
+0,Tcm/Naive helper T cells,0.54,Late erythroid,0.09,0.87
+1,Naive B cells,0.38,Memory B cells,0.19,0.81
+2,Tcm/Naive helper T cells,0.75,NK cells,0.04,0.72
+3,Tcm/Naive helper T cells,0.72,Tcm/Naive cytotoxic T cells,0.06,0.96
+4,Tem/Temra cytotoxic T cells,0.38,Tcm/Naive helper T cells,0.27,0.91
+5,Classical monocytes,0.38,Tcm/Naive helper T cells,0.34,0.72
+6,Tcm/Naive helper T cells,0.73,Myelocytes,0.04,0.85
+7,Tcm/Naive helper T cells,0.57,Mast cells,0.14,0.76
+8,Tcm/Naive helper T cells,0.56,Plasma cells,0.09,0.62
+9,Tcm/Naive helper T cells,0.59,Megakaryocytes/platelets,0.18,0.83

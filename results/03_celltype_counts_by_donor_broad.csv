@@ -1,0 +1,9 @@
+donor_id,Smoking_Status,sex,depth_tier,Low-quality,B cells,T cells,NK cells,Classical monocytes,Non-classical monocytes,Immature granulocytes,Basophils,Plasma cells,Platelets
+volunteer_0118,SMOKER,male,shallow,120,643,846,45,1007,57,80,107,32,80
+volunteer_0208,SMOKER,male,deep,44,62,400,84,97,39,6,25,14,32
+volunteer_0425,SMOKER,male,shallow,1714,148,1175,109,990,69,58,97,50,67
+volunteer_0513,NON_SMOKER,female,deep,500,591,2260,224,513,125,9,33,74,68
+volunteer_07XX,SMOKER,male,shallow,138,145,1975,202,555,51,184,190,135,158
+volunteer_0911,NON_SMOKER,male,shallow,38,36,627,97,111,28,1,14,11,23
+volunteer_0924,NON_SMOKER,female,deep,49,302,1236,236,102,11,1,22,93,63
+volunteer_1130,NON_SMOKER,female,shallow,493,74,1233,141,107,17,12,44,28,16
