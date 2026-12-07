@@ -1,0 +1,9 @@
+donor_id,Smoking_Status,sex,sex_source,cells
+volunteer_0118,SMOKER,male,reported,3017
+volunteer_0208,SMOKER,male,reported,803
+volunteer_0425,SMOKER,male,reported,4477
+volunteer_0513,NON_SMOKER,female,inferred_from_XIST,4397
+volunteer_07XX,SMOKER,male,reported,3733
+volunteer_0911,NON_SMOKER,male,reported,986
+volunteer_0924,NON_SMOKER,female,reported,2115
+volunteer_1130,NON_SMOKER,female,reported,2165

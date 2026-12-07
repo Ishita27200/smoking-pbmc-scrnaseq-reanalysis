@@ -1,0 +1,10 @@
+donor_id,Smoking_Status,cells_before,cells_after,fraction_kept
+volunteer_0118,SMOKER,4035,3017,0.75
+volunteer_0208,SMOKER,2389,803,0.34
+volunteer_0425,SMOKER,4580,4477,0.98
+volunteer_0513,NON_SMOKER,4893,4397,0.9
+volunteer_0531,SMOKER,4893,4397,0.9
+volunteer_07XX,SMOKER,4752,3733,0.79
+volunteer_0911,NON_SMOKER,3172,986,0.31
+volunteer_0924,NON_SMOKER,3360,2115,0.63
+volunteer_1130,NON_SMOKER,4331,2165,0.5

@@ -1,0 +1,19 @@
+name: smoke-sc
+channels:
+  - bioconda
+  - r
+  - conda-forge
+  - defaults
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - harmonypy
+  - scanpy
+  - python-igraph
+  - jupyter
+  - leidenalg
+  - python=3.11
+  - ipykernel
+  - scikit-image
+  - scipy=1.13
+prefix: /Users/ishita/miniforge3/envs/smoke-sc
