@@ -1,0 +1,14 @@
+"","n_cells","agreement"
+"Classical monocytes",1251,0.91
+"B cells",2001,0.88
+"CD4 T cells",5955,0.85
+"Immature granulocytes",351,0.83
+"Cytotoxic T cells",1371,0.79
+"Platelets",507,0.79
+"Non-classical monocytes",397,0.72
+"Classical monocytes (low-depth)",2231,0.66
+"Plasma cells",437,0.64
+"Basophils",532,0.53
+"Low-quality (T-like)",3096,0.37
+"NK cells",1138,0
+"T cells (low-depth)",2426,0

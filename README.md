@@ -50,6 +50,8 @@ A genetic sex check (XIST vs Y-chromosome genes) shows the duplicated sample is 
 - **Uneven quality:** two donors (0208, 0911) kept about a third of their cells after QC.
 - **Missing donor:** smoker 0531's own data isn't in the public files.
 
+
+
 ## Repo structure
 
     notebooks/
@@ -78,3 +80,5 @@ A genetic sex check (XIST vs Y-chromosome genes) shows the duplicated sample is 
 
 ## Author
 Ishita Sehgal · MSc Biotechnology, Delhi Technological University
+
+
