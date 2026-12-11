@@ -1,0 +1,9 @@
+,Classical monocytes,Cytotoxic (CD8 T + NK),CD4 T cells,B cells,smoking,sex,depth_tier
+volunteer_0118,-0.11,-0.06,-0.16,0.08,SMOKER,male,shallow
+volunteer_0208,1.39,0.88,1.12,0.71,SMOKER,male,deep
+volunteer_0425,-0.19,0.07,-0.16,0.07,SMOKER,male,shallow
+volunteer_07XX,-0.01,-0.03,-0.01,-0.11,SMOKER,male,shallow
+volunteer_0513,-0.19,-0.18,-0.22,0.1,NON_SMOKER,female,deep
+volunteer_0911,-0.64,-0.93,-0.64,-1.06,NON_SMOKER,male,shallow
+volunteer_0924,0.16,0.26,0.13,0.17,NON_SMOKER,female,deep
+volunteer_1130,-0.41,-0.01,-0.05,0.04,NON_SMOKER,female,shallow

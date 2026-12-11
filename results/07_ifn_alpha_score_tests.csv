@@ -1,0 +1,5 @@
+cell_type,n_genes,smoker_mean,never_mean,full_separation,p_perm
+Classical monocytes,83,0.269,-0.269,False,0.257
+Cytotoxic (CD8 T + NK),79,0.217,-0.217,False,0.371
+CD4 T cells,82,0.197,-0.197,False,0.4
+B cells,77,0.186,-0.186,False,0.486

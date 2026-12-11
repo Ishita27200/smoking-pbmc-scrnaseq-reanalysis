@@ -1,0 +1,17 @@
+cell_type,gene_set,n_genes,smoker_mean,never_mean,full_separation,p_perm_all8,p_perm_no0208
+Classical monocytes,TNF/NF-kB (all genes),159,0.151,-0.151,False,0.486,0.514
+Classical monocytes,"TNF/NF-kB (no IEG, no myeloid)",95,0.147,-0.147,False,0.457,0.457
+Classical monocytes,Inflammatory (all genes),130,0.116,-0.116,False,0.486,0.571
+Classical monocytes,"Inflammatory (no IEG, no myeloid)",85,0.106,-0.106,False,0.343,0.514
+Cytotoxic (CD8 T + NK),TNF/NF-kB (all genes),126,0.187,-0.187,False,0.429,0.343
+Cytotoxic (CD8 T + NK),"TNF/NF-kB (no IEG, no myeloid)",88,0.165,-0.165,False,0.457,0.371
+Cytotoxic (CD8 T + NK),Inflammatory (all genes),91,0.069,-0.069,False,0.686,0.629
+Cytotoxic (CD8 T + NK),"Inflammatory (no IEG, no myeloid)",76,0.051,-0.051,False,0.771,0.771
+CD4 T cells,TNF/NF-kB (all genes),143,0.327,-0.327,False,0.114,0.143
+CD4 T cells,"TNF/NF-kB (no IEG, no myeloid)",94,0.277,-0.277,False,0.143,0.143
+CD4 T cells,Inflammatory (all genes),109,0.227,-0.227,False,0.086,0.086
+CD4 T cells,"Inflammatory (no IEG, no myeloid)",85,0.188,-0.188,False,0.057,0.171
+B cells,TNF/NF-kB (all genes),130,0.144,-0.144,False,0.457,0.457
+B cells,"TNF/NF-kB (no IEG, no myeloid)",85,0.146,-0.146,False,0.543,0.543
+B cells,Inflammatory (all genes),87,0.139,-0.139,False,0.486,0.4
+B cells,"Inflammatory (no IEG, no myeloid)",72,0.133,-0.133,False,0.514,0.543
