@@ -1,0 +1,9 @@
+cell_type,smoker_mean_%,never_mean_%,log2FC,full_separation,p_perm,p_ttest_asin,fdr_perm,fdr_ttest
+CD4 T cells,29.765,49.479,-0.733,True,0.029,0.014,0.114,0.092
+Cytotoxic (CD8 T + NK),15.021,22.321,-0.571,False,0.229,0.252,0.366,0.403
+B cells,11.918,11.469,0.055,False,0.886,0.988,0.886,0.988
+Plasma cells,2.209,1.744,0.34,False,0.714,0.729,0.816,0.833
+Classical monocytes,31.445,11.557,1.443,False,0.086,0.053,0.171,0.105
+Non-classical monocytes,2.808,1.952,0.522,False,0.657,0.577,0.816,0.77
+Immature granulocytes,3.509,0.254,3.734,True,0.029,0.023,0.114,0.092
+Basophils,3.325,1.224,1.435,False,0.057,0.045,0.152,0.105

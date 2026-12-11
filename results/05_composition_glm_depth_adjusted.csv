@@ -1,0 +1,9 @@
+cell_type,OR_smoker,p_smoker,OR_deep,p_deep,dispersion
+CD4 T cells,0.399,0.039,0.893,0.749,53.486
+Cytotoxic (CD8 T + NK),0.597,0.383,1.017,0.977,83.793
+B cells,1.396,0.704,1.961,0.455,151.717
+Plasma cells,1.223,0.767,1.303,0.701,23.541
+Classical monocytes,3.047,0.094,0.723,0.596,88.411
+Non-classical monocytes,1.481,0.516,1.795,0.347,15.047
+Immature granulocytes,6.665,0.131,0.229,0.299,17.872
+Basophils,2.309,0.084,0.507,0.184,8.445

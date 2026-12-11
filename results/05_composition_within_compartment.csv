@@ -1,0 +1,10 @@
+measure,smoker_mean,never_mean,full_separation,p_perm
+Myeloid (% of all),40.304,15.198,True,0.029
+CD4 T cells (% of lymphoid),50.556,58.521,False,0.343
+Cytotoxic (CD8 T + NK) (% of lymphoid),23.388,25.508,False,0.8
+B cells (% of lymphoid),21.502,12.843,False,0.657
+Plasma cells (% of lymphoid),4.553,3.128,False,0.457
+Classical monocytes (% of myeloid),69.169,70.39,False,0.943
+Non-classical monocytes (% of myeloid),9.44,13.692,False,0.457
+Immature granulocytes (% of myeloid),8.435,2.189,False,0.114
+Basophils (% of myeloid),12.957,13.73,False,0.886
