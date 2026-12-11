@@ -1,0 +1,5 @@
+gene,cells_smoker,cells_never,p_cell_level_wilcoxon,p_donor_level_deseq2,fold_change_deseq2,mean_lognorm_smoker_cells,mean_lognorm_never_cells,pct_detected_smoker_cells,pct_detected_never_cells
+CD14,2422,790,4.647038608398463e-15,0.938,1.02,0.85,1.19,36.62,58.35
+CCR2,2422,790,3.858923561004736e-37,0.847,1.06,0.24,0.46,15.48,38.1
+CCR5,2422,790,1.3741187875231915e-11,0.527,1.35,0.04,0.06,2.19,7.34
+CD93,2422,790,5.131617432636291e-26,0.868,1.04,0.67,1.06,29.73,55.32

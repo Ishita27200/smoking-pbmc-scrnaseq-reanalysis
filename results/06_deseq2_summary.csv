@@ -1,0 +1,7 @@
+"dataset","genes_tested","padj_lt_0.05","padj_lt_0.10","sex_chrom_among_0.10"
+"b_cells__main",9913,3,3,2
+"cd4_t_cells__main",12282,1,1,0
+"classical_monocytes__consensus",10481,9,9,7
+"classical_monocytes__hq_only",9309,6,7,6
+"classical_monocytes__main",10610,8,9,7
+"cytotoxic_cd8_t_nk__main",9744,8,8,3

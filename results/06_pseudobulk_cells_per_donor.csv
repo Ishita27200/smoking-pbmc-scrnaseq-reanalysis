@@ -1,0 +1,11 @@
+,volunteer_0118,volunteer_0208,volunteer_0425,volunteer_07XX,volunteer_0513,volunteer_0911,volunteer_0924,volunteer_1130,min,eligible
+CD4 T cells | main,398,229,778,804,1518,333,843,760,229,True
+Cytotoxic (CD8 T + NK) | main,113,169,221,442,483,193,406,286,113,True
+B cells | main,615,62,130,132,564,35,287,71,35,True
+Plasma cells | main,32,14,47,128,71,11,90,27,11,False
+Classical monocytes | main,919,96,903,504,480,104,102,104,96,True
+Non-classical monocytes | main,52,39,54,43,118,28,10,17,10,False
+Immature granulocytes | main,73,6,50,172,8,1,0,12,0,False
+Basophils | main,104,25,87,177,33,13,22,43,13,False
+Classical monocytes | consensus,850,86,795,433,457,95,99,91,86,True
+Classical monocytes | hq_only,279,52,323,103,272,31,58,20,20,True
